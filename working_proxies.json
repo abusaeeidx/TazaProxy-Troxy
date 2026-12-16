@@ -1,2502 +1,2502 @@
 [
   {
-    "proxy": "https://47.254.36.213:50",
-    "latency": 2131.84,
+    "proxy": "https://47.89.159.212:199",
+    "latency": 2127.47,
     "type": "https"
   },
   {
-    "proxy": "https://8.130.71.75:9080",
-    "latency": 2522.98,
+    "proxy": "https://8.220.136.174:992",
+    "latency": 4354.74,
     "type": "https"
   },
   {
-    "proxy": "https://8.130.90.177:8008",
-    "latency": 2534.91,
+    "proxy": "https://8.220.204.215:3128",
+    "latency": 2257.12,
     "type": "https"
   },
   {
-    "proxy": "https://39.102.214.199:8095",
-    "latency": 2520.95,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.238.130.212:2000",
-    "latency": 2398.47,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.238.128.246:4145",
-    "latency": 2418.67,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.208.149:9080",
-    "latency": 2561.86,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.209.96.245:1099",
-    "latency": 2189.82,
-    "type": "https"
-  },
-  {
-    "proxy": "https://180.191.16.9:8085",
-    "latency": 7924.93,
-    "type": "https"
-  },
-  {
-    "proxy": "https://154.19.39.220:8090",
-    "latency": 1243.74,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.208.236:8443",
-    "latency": 2522.88,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.138.133.207:8008",
-    "latency": 2485.21,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.220.204.215:8443",
-    "latency": 2368.72,
-    "type": "https"
-  },
-  {
-    "proxy": "https://102.213.179.210:8080",
-    "latency": 5286.81,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.91.115.179:9080",
-    "latency": 2394.09,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.221.139.222:3129",
-    "latency": 2319.57,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.215.3.250:8118",
-    "latency": 2474.64,
-    "type": "https"
-  },
-  {
-    "proxy": "https://138.68.60.8:80",
-    "latency": 217.53,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.221.141.88:8118",
-    "latency": 2319.78,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.208.236:10000",
-    "latency": 2523.68,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.92.152.43:8181",
-    "latency": 2525.88,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.91.115.179:7890",
-    "latency": 2357.43,
-    "type": "https"
-  },
-  {
-    "proxy": "https://103.167.171.151:8097",
-    "latency": 2558.76,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.156.191:6666",
-    "latency": 8046.86,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.128.6:8090",
-    "latency": 2363.7,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.254.36.213:999",
-    "latency": 2132.48,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.100.130.127:8090",
-    "latency": 2478.11,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.220.204.215:80",
-    "latency": 2369.45,
-    "type": "https"
-  },
-  {
-    "proxy": "https://103.156.233.19:8080",
-    "latency": 14869.35,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.121.183.107:9000",
-    "latency": 2505.49,
-    "type": "https"
-  },
-  {
-    "proxy": "https://149.129.226.9:1080",
-    "latency": 2472.78,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.195.139:3333",
-    "latency": 2160.75,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.121.133.212:8008",
-    "latency": 2501.79,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.250.159.65:443",
-    "latency": 5288.42,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.208.149:12000",
-    "latency": 2517.62,
-    "type": "https"
-  },
-  {
-    "proxy": "https://202.69.38.82:8080",
-    "latency": 7264.15,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.195.191:5060",
-    "latency": 2496.54,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.91.109.17:8060",
-    "latency": 2389.78,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.209.128:1111",
-    "latency": 2518.0,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.215.3.250:8081",
-    "latency": 5399.64,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.221.141.88:8081",
-    "latency": 2332.65,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.91.89.3:35",
-    "latency": 2193.17,
-    "type": "https"
-  },
-  {
-    "proxy": "https://103.174.236.118:8080",
-    "latency": 5080.69,
-    "type": "https"
-  },
-  {
-    "proxy": "https://41.90.103.85:8080",
-    "latency": 8977.77,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.74.46.81:8118",
-    "latency": 2321.29,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.195.173:9080",
-    "latency": 2156.9,
-    "type": "https"
-  },
-  {
-    "proxy": "https://160.22.45.10:8080",
-    "latency": 3870.54,
-    "type": "https"
-  },
-  {
-    "proxy": "https://106.0.158.114:8080",
-    "latency": 6874.42,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.74.46.81:45",
-    "latency": 2320.74,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.221.139.222:8889",
-    "latency": 2320.81,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.104.198.111:8008",
-    "latency": 2538.69,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.219.229.53:80",
-    "latency": 2442.41,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.209.128:8008",
-    "latency": 2507.87,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.138.149.37:3333",
-    "latency": 2494.99,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.128.6:123",
-    "latency": 2584.5,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.215.12.103:8008",
-    "latency": 2477.87,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.76.144.139:8000",
-    "latency": 2400.9,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.251.87.74:3128",
-    "latency": 2133.71,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.251.73.54:8118",
-    "latency": 2134.97,
-    "type": "https"
-  },
-  {
-    "proxy": "https://103.183.8.183:8080",
-    "latency": 4465.59,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.194.78:8443",
-    "latency": 2157.86,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.104.28.135:20002",
-    "latency": 2504.74,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.148.23.202:8080",
-    "latency": 2511.21,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.210.176:8081",
-    "latency": 2511.85,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.220.205.172:4145",
-    "latency": 8156.53,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.104.27.89:9098",
-    "latency": 2519.9,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.238.134.126:9999",
-    "latency": 2397.17,
-    "type": "https"
-  },
-  {
-    "proxy": "https://193.38.224.169:8081",
-    "latency": 5424.8,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.91.89.3:8999",
-    "latency": 2189.98,
-    "type": "https"
-  },
-  {
-    "proxy": "https://79.106.108.147:8079",
-    "latency": 7794.35,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.220.136.174:89",
-    "latency": 2434.53,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.250.11.111:8081",
-    "latency": 2451.8,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.51.115:3129",
-    "latency": 2189.77,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.215.3.250:8000",
-    "latency": 2473.86,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.106.198.144:8000",
-    "latency": 2486.93,
-    "type": "https"
-  },
-  {
-    "proxy": "https://103.66.44.34:8080",
-    "latency": 7389.0,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.210.176:6379",
-    "latency": 2518.94,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.89.159.212:80",
-    "latency": 2007.57,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.49.86:808",
-    "latency": 5195.73,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.214.199:5060",
-    "latency": 2520.56,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.116.181.146:8081",
-    "latency": 2498.84,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.91.109.17:10",
-    "latency": 2388.89,
-    "type": "https"
-  },
-  {
-    "proxy": "https://211.95.152.50:45046",
-    "latency": 2361.92,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.220.204.92:9080",
-    "latency": 2384.26,
-    "type": "https"
-  },
-  {
-    "proxy": "https://157.20.142.34:9595",
-    "latency": 8774.43,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.220.141.8:8888",
-    "latency": 2434.85,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.92.194.235:9098",
-    "latency": 2527.82,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.134.213:20002",
-    "latency": 2369.19,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.138.82.6:9080",
-    "latency": 2493.52,
-    "type": "https"
-  },
-  {
-    "proxy": "https://18.170.45.5:6022",
-    "latency": 356.55,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.74.46.81:50",
-    "latency": 2328.28,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.254.36.213:199",
-    "latency": 2136.72,
-    "type": "https"
-  },
-  {
-    "proxy": "https://181.78.216.93:999",
-    "latency": 3752.74,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.121.182.36:1088",
-    "latency": 2507.23,
-    "type": "https"
-  },
-  {
-    "proxy": "https://103.171.255.58:8080",
-    "latency": 2836.79,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.128.6:8082",
-    "latency": 2522.19,
-    "type": "https"
-  },
-  {
-    "proxy": "https://139.224.207.73:3129",
-    "latency": 2476.05,
-    "type": "https"
-  },
-  {
-    "proxy": "https://121.43.109.88:1111",
-    "latency": 2491.57,
-    "type": "https"
-  },
-  {
-    "proxy": "https://103.217.179.216:8080",
-    "latency": 2240.66,
-    "type": "https"
-  },
-  {
-    "proxy": "https://180.191.137.111:8082",
-    "latency": 5469.14,
-    "type": "https"
-  },
-  {
-    "proxy": "https://103.164.229.149:8080",
-    "latency": 5469.16,
-    "type": "https"
-  },
-  {
-    "proxy": "https://79.98.32.90:8080",
-    "latency": 3962.12,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.121.182.88:8443",
-    "latency": 4421.02,
-    "type": "https"
-  },
-  {
-    "proxy": "https://120.25.189.254:9999",
-    "latency": 2496.38,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.92.82.167:8080",
-    "latency": 2940.54,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.90.149.238:90",
-    "latency": 2007.6,
-    "type": "https"
-  },
-  {
-    "proxy": "https://103.175.237.36:8080",
-    "latency": 10351.0,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.137.62.53:8999",
-    "latency": 2541.69,
-    "type": "https"
-  },
-  {
-    "proxy": "https://45.65.138.48:999",
-    "latency": 2447.07,
-    "type": "https"
-  },
-  {
-    "proxy": "https://210.87.93.164:8080",
-    "latency": 15157.96,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.215.12.103:8443",
-    "latency": 2475.1,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.91.109.17:8080",
-    "latency": 2347.21,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.220.205.172:1234",
-    "latency": 2366.06,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.121.183.107:4006",
-    "latency": 2512.21,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.108.159.113:4006",
-    "latency": 2521.3,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.222.157:1081",
-    "latency": 2511.31,
-    "type": "https"
-  },
-  {
-    "proxy": "https://183.88.213.178:8080",
-    "latency": 5080.28,
-    "type": "https"
-  },
-  {
-    "proxy": "https://190.2.214.147:999",
-    "latency": 906.38,
-    "type": "https"
-  },
-  {
-    "proxy": "https://139.59.1.14:3128",
-    "latency": 818.25,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.222.247:8000",
-    "latency": 2500.79,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.104.69.76:9098",
-    "latency": 4478.11,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.89.159.212:20000",
-    "latency": 2006.89,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.104.27.249:3128",
-    "latency": 2515.62,
-    "type": "https"
-  },
-  {
-    "proxy": "https://179.49.113.225:999",
-    "latency": 3334.16,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.209.96.245:9080",
-    "latency": 5168.69,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.148.22.214:8081",
-    "latency": 2522.92,
-    "type": "https"
-  },
-  {
-    "proxy": "https://123.154.111.249:8085",
-    "latency": 1195.58,
-    "type": "https"
-  },
-  {
-    "proxy": "https://106.14.104.220:9080",
-    "latency": 2479.88,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.121.182.88:808",
-    "latency": 2519.45,
-    "type": "https"
-  },
-  {
-    "proxy": "https://38.156.23.52:999",
-    "latency": 15692.39,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.221.139.222:80",
-    "latency": 2321.22,
-    "type": "https"
-  },
-  {
-    "proxy": "https://34.102.241.71:80",
-    "latency": 43.02,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.112.11.170:13",
-    "latency": 2497.57,
-    "type": "https"
-  },
-  {
-    "proxy": "https://106.15.58.163:9080",
-    "latency": 2485.98,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.137.13.191:8080",
-    "latency": 2552.61,
-    "type": "https"
-  },
-  {
-    "proxy": "https://181.78.94.22:9991",
-    "latency": 17264.79,
-    "type": "https"
-  },
-  {
-    "proxy": "https://139.224.195.153:8008",
-    "latency": 2477.92,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.91.29.151:33427",
-    "latency": 5678.54,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.91.120.190:9200",
-    "latency": 2372.5,
-    "type": "https"
-  },
-  {
-    "proxy": "https://49.145.48.165:8080",
-    "latency": 11866.59,
-    "type": "https"
-  },
-  {
-    "proxy": "https://103.139.242.181:83",
-    "latency": 12120.06,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.104.59.56:8889",
-    "latency": 2524.59,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.220.204.92:3129",
-    "latency": 2369.42,
-    "type": "https"
-  },
-  {
-    "proxy": "https://190.110.34.20:999",
-    "latency": 8604.26,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.238.134.126:14",
-    "latency": 2397.08,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.119.164.33:8080",
-    "latency": 2501.0,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.195.139:5060",
-    "latency": 2161.27,
-    "type": "https"
-  },
-  {
-    "proxy": "https://139.196.175.68:8118",
-    "latency": 2481.42,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.49.86:9080",
-    "latency": 2762.17,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.212.151.166:10243",
-    "latency": 2430.3,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.215.187:4002",
-    "latency": 2494.6,
-    "type": "https"
-  },
-  {
-    "proxy": "https://111.119.162.248:10908",
-    "latency": 4027.02,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.107.142.198:2000",
-    "latency": 2497.82,
-    "type": "https"
-  },
-  {
-    "proxy": "https://151.185.58.17:80",
-    "latency": 5714.39,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.119.22.156:9080",
-    "latency": 2495.48,
-    "type": "https"
-  },
-  {
-    "proxy": "https://149.129.226.9:41",
-    "latency": 2472.7,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.237.2.245:8081",
-    "latency": 2735.49,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.215.12.103:8002",
-    "latency": 2475.01,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.238.134.126:8291",
-    "latency": 2398.08,
-    "type": "https"
-  },
-  {
-    "proxy": "https://139.224.186.221:1111",
-    "latency": 2471.49,
-    "type": "https"
-  },
-  {
-    "proxy": "https://201.28.86.18:61804",
-    "latency": 8281.35,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.250.51.110:100",
-    "latency": 2457.47,
-    "type": "https"
-  },
-  {
-    "proxy": "https://138.99.176.139:999",
-    "latency": 6174.06,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.210.17.35:1311",
-    "latency": 2399.4,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.211.162:8008",
-    "latency": 2561.24,
-    "type": "https"
-  },
-  {
-    "proxy": "https://93.123.16.38:80",
-    "latency": 262.4,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.130.74.114:8008",
-    "latency": 2527.65,
-    "type": "https"
-  },
-  {
-    "proxy": "https://38.57.65.195:999",
-    "latency": 13282.67,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.222.247:8081",
-    "latency": 2499.88,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.100.88.89:9080",
-    "latency": 2528.56,
-    "type": "https"
-  },
-  {
-    "proxy": "https://190.97.253.234:999",
-    "latency": 7937.26,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.250.159.65:4145",
-    "latency": 2452.25,
-    "type": "https"
-  },
-  {
-    "proxy": "https://38.199.250.3:999",
-    "latency": 9648.0,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.215.187:8888",
-    "latency": 7715.05,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.194.78:8081",
-    "latency": 2159.39,
-    "type": "https"
-  },
-  {
-    "proxy": "https://106.15.58.163:8888",
-    "latency": 2480.33,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.238.128.246:17",
-    "latency": 2419.05,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.92.194.235:1081",
-    "latency": 2521.17,
-    "type": "https"
-  },
-  {
-    "proxy": "https://207.177.122.144:8080",
-    "latency": 6125.52,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.89.159.212:137",
-    "latency": 2459.91,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.220.205.172:80",
-    "latency": 2382.09,
-    "type": "https"
-  },
-  {
-    "proxy": "https://153.0.171.163:8085",
-    "latency": 1152.69,
-    "type": "https"
-  },
-  {
-    "proxy": "https://128.140.113.110:5678",
-    "latency": 2203.36,
-    "type": "https"
-  },
-  {
-    "proxy": "https://103.249.19.50:10001",
-    "latency": 2726.81,
-    "type": "https"
-  },
-  {
-    "proxy": "https://103.157.58.49:8080",
-    "latency": 10867.22,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.91.115.179:3129",
-    "latency": 2356.2,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.92.143.92:82",
-    "latency": 2532.52,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.130.54.67:8800",
-    "latency": 2523.78,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.91.29.151:8118",
-    "latency": 2322.76,
-    "type": "https"
-  },
-  {
-    "proxy": "https://114.215.127.92:12000",
-    "latency": 2558.88,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.214.152:80",
-    "latency": 2508.85,
-    "type": "https"
-  },
-  {
-    "proxy": "https://36.91.148.36:8080",
-    "latency": 13236.32,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.195.191:6379",
-    "latency": 2495.31,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.76.144.139:9443",
-    "latency": 2399.35,
-    "type": "https"
-  },
-  {
-    "proxy": "https://103.203.234.105:3127",
-    "latency": 8500.33,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.251.87.199:2012",
-    "latency": 2134.17,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.104.57.33:7777",
-    "latency": 2524.84,
-    "type": "https"
-  },
-  {
-    "proxy": "https://202.58.64.30:8080",
-    "latency": 5452.31,
-    "type": "https"
-  },
-  {
-    "proxy": "https://46.249.124.244:1390",
-    "latency": 5608.52,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.209.96.245:8443",
-    "latency": 2191.06,
-    "type": "https"
-  },
-  {
-    "proxy": "https://36.93.92.250:8080",
-    "latency": 7918.3,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.104.198.111:9080",
-    "latency": 2504.19,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.106.216.202:8008",
-    "latency": 2483.6,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.138.131.110:8888",
-    "latency": 2487.37,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.195.191:18080",
-    "latency": 2497.51,
+    "proxy": "https://8.215.12.103:8081",
+    "latency": 2351.28,
     "type": "https"
   },
   {
     "proxy": "https://149.129.226.9:8000",
-    "latency": 4919.64,
+    "latency": 2350.91,
     "type": "https"
   },
   {
-    "proxy": "https://47.119.22.156:8081",
-    "latency": 3078.87,
+    "proxy": "https://8.213.222.247:20000",
+    "latency": 4481.96,
     "type": "https"
   },
   {
-    "proxy": "https://39.102.208.189:8090",
-    "latency": 2509.63,
+    "proxy": "https://47.250.159.65:4145",
+    "latency": 3938.72,
     "type": "https"
   },
   {
-    "proxy": "https://47.250.155.254:41451",
-    "latency": 2454.45,
-    "type": "https"
-  },
-  {
-    "proxy": "https://51.16.4.39:18989",
-    "latency": 637.7,
-    "type": "https"
-  },
-  {
-    "proxy": "https://103.172.172.243:8080",
-    "latency": 10088.76,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.49.86:8008",
-    "latency": 2189.41,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.116.181.146:9098",
-    "latency": 2478.45,
-    "type": "https"
-  },
-  {
-    "proxy": "https://89.45.209.131:8080",
-    "latency": 3924.84,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.134.213:8008",
-    "latency": 2366.1,
-    "type": "https"
-  },
-  {
-    "proxy": "http://128.0.7.126:8080",
-    "latency": 4468.65,
-    "type": "http"
-  },
-  {
-    "proxy": "https://202.8.29.92:8080",
-    "latency": 12222.72,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.211.162:8888",
-    "latency": 2503.23,
-    "type": "https"
-  },
-  {
-    "proxy": "https://101.132.252.152:3128",
-    "latency": 2490.3,
-    "type": "https"
-  },
-  {
-    "proxy": "https://104.168.132.246:3128",
-    "latency": 11749.35,
-    "type": "https"
-  },
-  {
-    "proxy": "https://38.43.158.7:8080",
-    "latency": 5319.03,
-    "type": "https"
-  },
-  {
-    "proxy": "https://134.122.111.42:3280",
-    "latency": 17135.1,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.214.199:9098",
-    "latency": 2514.4,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.76.144.139:800",
-    "latency": 7462.97,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.99.112.148:8888",
-    "latency": 2491.91,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.219.229.53:10000",
-    "latency": 2452.17,
-    "type": "https"
-  },
-  {
-    "proxy": "https://45.94.169.112:80",
-    "latency": 252.79,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.90.149.238:8889",
-    "latency": 2009.01,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.221.138.111:2000",
-    "latency": 2321.11,
-    "type": "https"
-  },
-  {
-    "proxy": "https://24.119.238.146:10000",
-    "latency": 10930.37,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.213.50:3129",
-    "latency": 2509.57,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.51.115:1080",
-    "latency": 2190.16,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.209.96.245:1080",
-    "latency": 2191.71,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.237.107.41:85",
-    "latency": 6752.53,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.250.155.254:10002",
-    "latency": 2457.43,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.252.18.37:50",
-    "latency": 2008.75,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.194.78:111",
-    "latency": 2165.67,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.104.198.111:8443",
-    "latency": 2506.79,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.194.85:1080",
-    "latency": 2160.61,
-    "type": "https"
-  },
-  {
-    "proxy": "https://159.65.230.46:8888",
-    "latency": 32.86,
-    "type": "https"
-  },
-  {
-    "proxy": "https://106.15.58.163:6588",
-    "latency": 2474.58,
-    "type": "https"
-  },
-  {
-    "proxy": "https://38.156.238.24:999",
-    "latency": 14041.77,
-    "type": "https"
-  },
-  {
-    "proxy": "https://139.224.195.153:3129",
-    "latency": 2473.8,
-    "type": "https"
-  },
-  {
-    "proxy": "https://103.106.216.231:8097",
-    "latency": 2930.55,
-    "type": "https"
-  },
-  {
-    "proxy": "https://152.231.27.124:999",
-    "latency": 3844.57,
-    "type": "https"
-  },
-  {
-    "proxy": "https://161.49.218.139:10101",
-    "latency": 6857.26,
-    "type": "https"
-  },
-  {
-    "proxy": "https://38.19.43.1:999",
-    "latency": 1049.3,
-    "type": "https"
-  },
-  {
-    "proxy": "https://118.69.183.149:8080",
-    "latency": 2435.54,
-    "type": "https"
-  },
-  {
-    "proxy": "https://210.87.125.57:8080",
-    "latency": 4736.94,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.90.149.238:10008",
-    "latency": 2006.89,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.130.74.114:8081",
-    "latency": 2522.92,
-    "type": "https"
-  },
-  {
-    "proxy": "https://160.19.18.219:8080",
-    "latency": 10611.12,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.212.168.170:8082",
-    "latency": 2507.33,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.195.139:4145",
-    "latency": 2162.77,
-    "type": "https"
-  },
-  {
-    "proxy": "https://101.132.252.152:9000",
-    "latency": 2481.72,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.213.213:9999",
-    "latency": 2505.12,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.92.152.43:8081",
-    "latency": 2524.5,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.119.22.156:3128",
-    "latency": 2568.51,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.212.165.164:5008",
-    "latency": 2529.4,
-    "type": "https"
-  },
-  {
-    "proxy": "https://38.156.246.1:999",
-    "latency": 5719.14,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.200.183:80",
-    "latency": 2158.68,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.251.87.199:9098",
-    "latency": 2133.65,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.209.96.245:9098",
-    "latency": 2190.5,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.138.82.6:4145",
-    "latency": 2495.36,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.238.130.212:20000",
-    "latency": 2417.03,
-    "type": "https"
-  },
-  {
-    "proxy": "https://180.191.124.206:8081",
-    "latency": 3746.91,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.91.120.190:8081",
-    "latency": 2371.4,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.251.87.199:80",
-    "latency": 2136.86,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.156.191:443",
-    "latency": 2372.2,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.210.17.35:8445",
-    "latency": 2398.0,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.251.73.54:888",
-    "latency": 2137.27,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.104.27.249:80",
-    "latency": 2506.46,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.238.128.246:8002",
-    "latency": 2419.71,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.91.89.3:139",
-    "latency": 2191.2,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.220.136.174:8080",
-    "latency": 2475.68,
-    "type": "https"
-  },
-  {
-    "proxy": "https://120.26.104.146:8081",
-    "latency": 2504.92,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.250.177.202:104",
-    "latency": 2451.26,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.238.128.246:9200",
-    "latency": 2400.02,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.195.191:1081",
-    "latency": 7175.81,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.251.87.74:3129",
-    "latency": 2133.28,
-    "type": "https"
-  },
-  {
-    "proxy": "https://37.120.189.106:80",
-    "latency": 199.78,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.104.69.76:80",
-    "latency": 2522.43,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.130.36.163:8081",
-    "latency": 2569.22,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.134.149.133:8008",
-    "latency": 2480.5,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.200.183:8008",
-    "latency": 2158.92,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.92.143.92:8008",
-    "latency": 2526.03,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.120.0.231:9091",
-    "latency": 2523.73,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.213.3:8080",
-    "latency": 2513.97,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.222.247:8080",
-    "latency": 2499.93,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.130.54.67:80",
-    "latency": 2526.99,
-    "type": "https"
-  },
-  {
-    "proxy": "https://139.162.78.109:80",
-    "latency": 481.14,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.138.131.110:80",
-    "latency": 2486.55,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.220.136.174:8888",
-    "latency": 2441.62,
-    "type": "https"
-  },
-  {
-    "proxy": "https://177.234.217.92:999",
-    "latency": 6099.64,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.238.60.156:4002",
-    "latency": 2398.26,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.251.73.54:9050",
-    "latency": 2132.88,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.250.159.65:1081",
-    "latency": 2450.08,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.100.130.127:8080",
-    "latency": 2485.4,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.195.139:111",
-    "latency": 2166.85,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.92.194.235:3128",
-    "latency": 2520.78,
-    "type": "https"
-  },
-  {
-    "proxy": "https://191.44.125.14:8080",
-    "latency": 1037.18,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.237.113.119:8888",
-    "latency": 5591.58,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.92.82.167:1088",
-    "latency": 3401.05,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.107.142.198:8082",
-    "latency": 2492.69,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.121.133.212:3129",
-    "latency": 2500.25,
-    "type": "https"
-  },
-  {
-    "proxy": "https://92.51.45.150:10808",
-    "latency": 6838.81,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.209.163:3128",
-    "latency": 2516.3,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.104.27.165:8090",
-    "latency": 2509.79,
-    "type": "https"
-  },
-  {
-    "proxy": "https://173.181.143.245:80",
-    "latency": 21853.09,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.138.149.37:30001",
-    "latency": 2490.42,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.251.73.54:4145",
-    "latency": 2128.69,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.195.191:80",
-    "latency": 2495.01,
-    "type": "https"
-  },
-  {
-    "proxy": "https://101.132.249.207:8333",
-    "latency": 2470.73,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.215.187:8080",
-    "latency": 2499.36,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.209.128:80",
-    "latency": 2515.14,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.121.183.107:9999",
-    "latency": 2522.74,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.130.36.163:8080",
-    "latency": 2531.95,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.237.2.245:8083",
-    "latency": 2451.15,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.254.36.213:6379",
-    "latency": 2133.38,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.251.74.38:10000",
-    "latency": 2134.84,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.195.173:80",
-    "latency": 2161.15,
-    "type": "https"
-  },
-  {
-    "proxy": "https://115.178.53.114:8080",
-    "latency": 9146.96,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.91.120.190:106",
-    "latency": 5185.64,
-    "type": "https"
-  },
-  {
-    "proxy": "https://126.209.107.170:8082",
-    "latency": 5023.51,
-    "type": "https"
-  },
-  {
-    "proxy": "https://162.255.110.24:8080",
-    "latency": 4353.2,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.91.89.3:5060",
-    "latency": 2190.14,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.250.155.254:89",
-    "latency": 2449.96,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.91.121.127:8888",
-    "latency": 2349.03,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.221.141.88:2101",
-    "latency": 2320.86,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.100.73.178:8888",
-    "latency": 2475.22,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.195.139:8888",
-    "latency": 2158.74,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.194.85:193",
-    "latency": 9275.7,
-    "type": "https"
-  },
-  {
-    "proxy": "https://106.14.91.83:8008",
-    "latency": 2473.53,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.252.11.233:999",
-    "latency": 2009.0,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.138.131.110:9080",
-    "latency": 2514.34,
-    "type": "https"
-  },
-  {
-    "proxy": "https://27.74.247.173:8080",
-    "latency": 8508.33,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.220.204.215:4145",
-    "latency": 2367.27,
-    "type": "https"
-  },
-  {
-    "proxy": "https://45.175.144.79:4080",
-    "latency": 396.94,
-    "type": "https"
-  },
-  {
-    "proxy": "https://203.142.71.53:8080",
-    "latency": 19416.05,
-    "type": "https"
-  },
-  {
-    "proxy": "https://103.48.68.6:84",
-    "latency": 4993.67,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.220.136.174:9098",
-    "latency": 2461.62,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.237.113.119:1080",
-    "latency": 5664.55,
-    "type": "https"
-  },
-  {
-    "proxy": "https://89.43.132.219:8080",
-    "latency": 5049.37,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.119.19.221:3128",
-    "latency": 2492.8,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.92.152.43:9080",
-    "latency": 2514.03,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.213.187:9080",
-    "latency": 2515.78,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.221.139.222:8108",
-    "latency": 2322.53,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.104.57.33:100",
-    "latency": 2534.72,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.212.165.164:5004",
-    "latency": 2454.93,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.92.143.92:8181",
-    "latency": 2527.71,
-    "type": "https"
-  },
-  {
-    "proxy": "https://186.97.192.59:999",
-    "latency": 5399.68,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.116.210.163:8081",
-    "latency": 2465.91,
-    "type": "https"
-  },
-  {
-    "proxy": "https://120.79.21.48:808",
-    "latency": 4521.16,
-    "type": "https"
-  },
-  {
-    "proxy": "https://181.48.39.89:8080",
-    "latency": 7700.39,
-    "type": "https"
-  },
-  {
-    "proxy": "https://46.35.9.110:80",
-    "latency": 362.76,
-    "type": "https"
-  },
-  {
-    "proxy": "https://196.251.193.252:8083",
-    "latency": 12086.15,
-    "type": "https"
-  },
-  {
-    "proxy": "https://190.110.36.198:999",
-    "latency": 6151.13,
-    "type": "https"
-  },
-  {
-    "proxy": "https://77.238.79.111:8080",
-    "latency": 8629.12,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.107.142.198:9090",
-    "latency": 2505.95,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.148.20.126:8081",
-    "latency": 2507.93,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.238.60.156:8443",
-    "latency": 2418.6,
-    "type": "https"
-  },
-  {
-    "proxy": "https://194.58.42.230:3128",
-    "latency": 6197.87,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.112.15.44:8081",
-    "latency": 2498.43,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.104.28.135:8888",
-    "latency": 2572.69,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.220.204.215:8081",
-    "latency": 2368.64,
-    "type": "https"
-  },
-  {
-    "proxy": "https://187.190.58.152:8081",
-    "latency": 6318.04,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.210.222:9080",
-    "latency": 2554.36,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.74.46.81:8000",
-    "latency": 2346.17,
-    "type": "https"
-  },
-  {
-    "proxy": "https://179.61.98.3:999",
-    "latency": 3320.23,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.105.122.72:8080",
-    "latency": 2533.95,
-    "type": "https"
-  },
-  {
-    "proxy": "https://206.135.47.110:999",
-    "latency": 5028.83,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.221.138.111:18080",
-    "latency": 2325.23,
-    "type": "https"
-  },
-  {
-    "proxy": "https://101.132.249.207:8090",
-    "latency": 2476.93,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.51.115:8443",
-    "latency": 2190.52,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.237.2.245:3129",
-    "latency": 2502.37,
-    "type": "https"
-  },
-  {
-    "proxy": "https://134.175.156.147:8888",
-    "latency": 4067.76,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.100.88.89:8443",
-    "latency": 2561.02,
-    "type": "https"
-  },
-  {
-    "proxy": "https://138.59.233.59:8080",
-    "latency": 8271.62,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.221.141.88:5678",
-    "latency": 2326.9,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.237.107.41:4145",
-    "latency": 2446.79,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.208.189:3128",
-    "latency": 2502.38,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.90.167.27:8888",
-    "latency": 6659.91,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.210.17.35:8002",
-    "latency": 2400.3,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.194.85:9098",
-    "latency": 2158.01,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.252.11.233:8085",
-    "latency": 2007.67,
-    "type": "https"
-  },
-  {
-    "proxy": "https://14.225.240.23:8562",
-    "latency": 7026.68,
-    "type": "https"
-  },
-  {
-    "proxy": "https://166.148.173.191:80",
-    "latency": 8362.56,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.130.54.67:9080",
-    "latency": 2531.32,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.251.73.54:81",
-    "latency": 2136.66,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.138.133.207:8443",
-    "latency": 2486.87,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.215.12.103:5060",
-    "latency": 3867.51,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.90.149.238:9999",
-    "latency": 2137.97,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.195.173:100",
-    "latency": 2976.29,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.148.4.166:13",
-    "latency": 2507.82,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.146.200.53:8081",
-    "latency": 2646.69,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.211.64:8080",
-    "latency": 2510.64,
-    "type": "https"
-  },
-  {
-    "proxy": "https://111.119.162.248:10990",
-    "latency": 5498.63,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.222.157:8081",
-    "latency": 8118.47,
-    "type": "https"
-  },
-  {
-    "proxy": "https://121.43.109.88:8080",
-    "latency": 2494.4,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.121.182.36:9080",
-    "latency": 2496.89,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.91.120.190:3129",
-    "latency": 6338.72,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.119.20.8:8080",
-    "latency": 2528.26,
-    "type": "https"
-  },
-  {
-    "proxy": "https://181.224.175.240:999",
-    "latency": 11515.78,
-    "type": "https"
-  },
-  {
-    "proxy": "https://149.129.255.179:8081",
-    "latency": 3053.33,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.91.89.3:4000",
-    "latency": 2430.45,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.222.157:18080",
-    "latency": 2497.31,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.215.187:1081",
-    "latency": 2499.66,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.254.36.213:5060",
-    "latency": 2133.18,
-    "type": "https"
-  },
-  {
-    "proxy": "https://46.59.120.87:81",
-    "latency": 3959.77,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.210.17.35:8444",
-    "latency": 2397.66,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.89.159.212:9080",
-    "latency": 2006.15,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.213.187:1111",
-    "latency": 2522.99,
-    "type": "https"
-  },
-  {
-    "proxy": "https://39.102.209.163:8080",
-    "latency": 2525.89,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.211.49.86:9095",
-    "latency": 2189.51,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.220.204.92:9091",
-    "latency": 2381.45,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.252.18.37:5060",
-    "latency": 5112.11,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.138.131.110:9098",
-    "latency": 2490.9,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.195.191:8008",
-    "latency": 2502.58,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.252.11.233:8090",
-    "latency": 7286.19,
-    "type": "https"
-  },
-  {
-    "proxy": "https://116.0.53.40:8080",
-    "latency": 7879.15,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.89.159.212:8085",
-    "latency": 2007.41,
-    "type": "https"
-  },
-  {
-    "proxy": "https://47.91.121.127:194",
-    "latency": 2356.05,
-    "type": "https"
-  },
-  {
-    "proxy": "https://8.213.222.247:106",
-    "latency": 2497.88,
-    "type": "https"
-  },
-  {
-    "proxy": "https://101.132.248.7:20",
-    "latency": 2484.54,
-    "type": "https"
-  },
-  {
-    "proxy": "https://85.214.107.177:80",
-    "latency": 2343.69,
-    "type": "https"
-  },
-  {
-    "proxy": "https://161.22.33.125:999",
-    "latency": 13000.39,
+    "proxy": "https://8.138.149.37:8889",
+    "latency": 4407.0,
     "type": "https"
   },
   {
     "proxy": "https://138.68.60.8:8080",
-    "latency": 209.75,
+    "latency": 119.18,
     "type": "https"
   },
   {
-    "proxy": "https://45.194.3.132:8080",
-    "latency": 895.1,
+    "proxy": "https://8.213.195.191:1080",
+    "latency": 2375.92,
     "type": "https"
   },
   {
-    "proxy": "https://47.238.134.126:8080",
-    "latency": 2398.68,
+    "proxy": "https://8.130.37.235:9098",
+    "latency": 2329.17,
     "type": "https"
   },
   {
-    "proxy": "https://165.99.192.105:1111",
-    "latency": 9326.59,
+    "proxy": "https://18.231.126.121:8448",
+    "latency": 360.07,
     "type": "https"
   },
   {
-    "proxy": "https://77.242.177.57:3128",
-    "latency": 12372.94,
+    "proxy": "https://47.91.121.127:8008",
+    "latency": 2437.86,
     "type": "https"
   },
   {
-    "proxy": "https://47.252.18.37:9080",
-    "latency": 2010.06,
+    "proxy": "https://103.213.131.106:9090",
+    "latency": 7447.83,
     "type": "https"
   },
   {
-    "proxy": "https://47.237.107.41:8096",
-    "latency": 2448.6,
+    "proxy": "https://47.254.36.213:9091",
+    "latency": 4072.82,
     "type": "https"
   },
   {
-    "proxy": "https://47.237.113.119:10",
-    "latency": 5759.15,
+    "proxy": "https://103.42.242.33:1111",
+    "latency": 925.83,
     "type": "https"
   },
   {
-    "proxy": "https://47.238.134.126:1337",
-    "latency": 2399.47,
+    "proxy": "https://103.156.17.83:8818",
+    "latency": 1987.16,
     "type": "https"
   },
   {
-    "proxy": "https://47.116.126.57:9080",
-    "latency": 3565.37,
+    "proxy": "https://15.217.107.97:7014",
+    "latency": 318.38,
     "type": "https"
   },
   {
-    "proxy": "https://47.90.167.27:8443",
-    "latency": 2020.88,
+    "proxy": "https://186.250.202.104:8080",
+    "latency": 3966.34,
     "type": "https"
   },
   {
-    "proxy": "https://8.221.138.111:9200",
-    "latency": 2321.18,
+    "proxy": "https://103.156.75.42:8989",
+    "latency": 4557.0,
     "type": "https"
   },
   {
-    "proxy": "https://47.250.11.111:8085",
-    "latency": 2462.89,
+    "proxy": "https://8.212.151.166:1024",
+    "latency": 4375.03,
     "type": "https"
   },
   {
-    "proxy": "https://8.213.134.213:3128",
-    "latency": 3816.28,
+    "proxy": "https://47.251.87.74:8060",
+    "latency": 8585.19,
     "type": "https"
   },
   {
-    "proxy": "https://8.212.168.170:1000",
-    "latency": 2441.86,
+    "proxy": "https://203.210.84.100:8182",
+    "latency": 540.58,
     "type": "https"
   },
   {
-    "proxy": "https://8.213.156.191:9091",
-    "latency": 2381.22,
+    "proxy": "https://47.237.2.245:3129",
+    "latency": 4792.23,
     "type": "https"
   },
   {
-    "proxy": "https://188.165.199.207:80",
-    "latency": 4323.29,
+    "proxy": "https://8.213.195.191:9091",
+    "latency": 2402.17,
     "type": "https"
   },
   {
-    "proxy": "https://47.238.134.126:100",
-    "latency": 2398.97,
+    "proxy": "https://8.130.71.75:8086",
+    "latency": 2315.34,
     "type": "https"
   },
   {
-    "proxy": "https://47.121.133.212:9098",
-    "latency": 2508.57,
+    "proxy": "https://47.99.112.148:8888",
+    "latency": 4417.98,
     "type": "https"
   },
   {
-    "proxy": "https://47.107.166.143:8000",
-    "latency": 2495.57,
+    "proxy": "https://8.220.205.172:6379",
+    "latency": 2771.33,
     "type": "https"
   },
   {
-    "proxy": "https://65.108.159.129:1080",
-    "latency": 1097.73,
+    "proxy": "https://47.251.73.54:9080",
+    "latency": 2050.47,
     "type": "https"
   },
   {
-    "proxy": "https://8.138.149.37:3128",
-    "latency": 2506.08,
+    "proxy": "https://103.248.206.188:8080",
+    "latency": 2799.96,
     "type": "https"
   },
   {
-    "proxy": "https://47.251.74.38:8009",
-    "latency": 2131.01,
+    "proxy": "https://8.221.141.88:8113",
+    "latency": 4223.18,
     "type": "https"
   },
   {
-    "proxy": "https://8.213.156.191:1080",
-    "latency": 2368.48,
+    "proxy": "https://8.148.20.126:9098",
+    "latency": 4443.55,
     "type": "https"
   },
   {
-    "proxy": "https://47.254.36.213:20000",
-    "latency": 2133.01,
+    "proxy": "https://47.104.27.165:3128",
+    "latency": 4511.69,
     "type": "https"
   },
   {
-    "proxy": "https://196.1.93.10:80",
-    "latency": 11425.83,
+    "proxy": "https://34.207.102.197:9050",
+    "latency": 2865.56,
     "type": "https"
   },
   {
-    "proxy": "https://47.250.177.202:3129",
-    "latency": 2457.52,
+    "proxy": "https://103.124.227.36:8090",
+    "latency": 2370.57,
+    "type": "https"
+  },
+  {
+    "proxy": "https://221.178.239.200:7302",
+    "latency": 323.78,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.91.110.148:13",
+    "latency": 4939.75,
+    "type": "https"
+  },
+  {
+    "proxy": "https://154.59.56.72:999",
+    "latency": 3284.48,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.215.12.103:9050",
+    "latency": 2355.56,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.213.195.191:106",
+    "latency": 2380.53,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.252.18.37:80",
+    "latency": 2128.2,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.211.195.139:6379",
+    "latency": 2281.91,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.213.215.187:143",
+    "latency": 4500.28,
+    "type": "https"
+  },
+  {
+    "proxy": "https://154.18.196.6:8083",
+    "latency": 8122.61,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.104.198.111:8081",
+    "latency": 2345.58,
+    "type": "https"
+  },
+  {
+    "proxy": "https://139.224.207.73:8081",
+    "latency": 2390.45,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.104.69.76:6379",
+    "latency": 4374.04,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.215.15.163:8008",
+    "latency": 2353.48,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.213.128.6:11000",
+    "latency": 2252.69,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.121.182.36:3129",
+    "latency": 3866.12,
+    "type": "https"
+  },
+  {
+    "proxy": "https://18.231.214.206:24389",
+    "latency": 354.55,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.90.167.27:8880",
+    "latency": 2127.66,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.98.117.138:8080",
+    "latency": 3644.28,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.237.113.119:999",
+    "latency": 2331.01,
+    "type": "https"
+  },
+  {
+    "proxy": "https://52.195.147.51:12092",
+    "latency": 208.05,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.121.129.129:8080",
+    "latency": 2392.14,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.221.138.111:100",
+    "latency": 2204.51,
     "type": "https"
   },
   {
     "proxy": "https://8.220.141.8:100",
-    "latency": 2463.64,
+    "latency": 2339.92,
     "type": "https"
   },
   {
-    "proxy": "https://47.116.210.163:5060",
-    "latency": 2481.79,
+    "proxy": "https://8.215.3.250:3129",
+    "latency": 2356.65,
     "type": "https"
   },
   {
-    "proxy": "https://8.213.222.247:81",
-    "latency": 2499.23,
+    "proxy": "https://131.222.213.76:8080",
+    "latency": 9215.63,
     "type": "https"
   },
   {
-    "proxy": "https://47.252.18.37:8443",
-    "latency": 2009.84,
+    "proxy": "https://8.213.222.157:9080",
+    "latency": 2379.08,
     "type": "https"
   },
   {
-    "proxy": "https://58.27.200.225:8080",
-    "latency": 14760.98,
+    "proxy": "https://8.211.194.85:1080",
+    "latency": 2293.27,
     "type": "https"
   },
   {
-    "proxy": "https://47.91.120.190:8080",
-    "latency": 2361.04,
+    "proxy": "https://8.213.156.191:221",
+    "latency": 4280.05,
     "type": "https"
   },
   {
-    "proxy": "https://47.99.112.148:8081",
-    "latency": 2481.6,
+    "proxy": "https://47.121.129.129:3128",
+    "latency": 2381.49,
     "type": "https"
   },
   {
-    "proxy": "https://188.191.165.159:8080",
-    "latency": 530.56,
+    "proxy": "https://47.91.109.17:1081",
+    "latency": 2440.2,
     "type": "https"
   },
   {
-    "proxy": "https://47.91.109.17:193",
-    "latency": 2327.33,
+    "proxy": "https://8.220.204.92:18080",
+    "latency": 2247.87,
     "type": "https"
   },
   {
-    "proxy": "https://120.26.52.35:3128",
-    "latency": 2504.89,
+    "proxy": "https://39.104.23.154:8081",
+    "latency": 2323.63,
     "type": "https"
   },
   {
-    "proxy": "https://47.250.51.110:31281",
-    "latency": 2457.06,
+    "proxy": "https://103.178.171.175:3125",
+    "latency": 12534.42,
     "type": "https"
   },
   {
-    "proxy": "https://8.137.38.48:80",
-    "latency": 4600.21,
+    "proxy": "https://103.176.174.100:8080",
+    "latency": 17713.49,
     "type": "https"
   },
   {
-    "proxy": "https://47.250.140.201:7000",
-    "latency": 6072.16,
+    "proxy": "https://39.102.210.176:8081",
+    "latency": 2303.41,
     "type": "https"
   },
   {
-    "proxy": "https://154.27.192.69:999",
-    "latency": 13034.94,
+    "proxy": "https://128.140.113.110:8081",
+    "latency": 2588.19,
     "type": "https"
   },
   {
-    "proxy": "https://91.107.248.7:80",
-    "latency": 397.72,
+    "proxy": "https://47.250.155.254:10002",
+    "latency": 2333.4,
     "type": "https"
   },
   {
-    "proxy": "https://144.79.228.174:8080",
-    "latency": 8250.48,
+    "proxy": "https://8.209.96.245:8081",
+    "latency": 2301.0,
     "type": "https"
   },
   {
-    "proxy": "https://196.1.93.16:80",
-    "latency": 13506.92,
+    "proxy": "https://8.211.195.173:2873",
+    "latency": 6042.73,
     "type": "https"
   },
   {
-    "proxy": "https://103.51.223.133:8080",
-    "latency": 1130.93,
+    "proxy": "https://8.210.17.35:80",
+    "latency": 4122.09,
     "type": "https"
   },
   {
-    "proxy": "https://93.123.16.14:80",
-    "latency": 222.38,
+    "proxy": "https://103.242.104.213:8080",
+    "latency": 1916.11,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.116.126.57:20002",
+    "latency": 2398.53,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.220.141.8:1081",
+    "latency": 2379.04,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.220.141.8:30001",
+    "latency": 2319.03,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.238.134.126:10804",
+    "latency": 2284.45,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.211.200.183:80",
+    "latency": 4327.22,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.219.229.53:3128",
+    "latency": 2546.4,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.215.12.103:9080",
+    "latency": 2357.42,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.119.164.33:8090",
+    "latency": 2384.22,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.208.236:8081",
+    "latency": 2350.72,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.91.29.151:8888",
+    "latency": 4222.04,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.138.125.130:9999",
+    "latency": 2390.03,
+    "type": "https"
+  },
+  {
+    "proxy": "https://13.239.253.213:13631",
+    "latency": 302.02,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.90.149.238:8888",
+    "latency": 2127.63,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.137.13.191:8085",
+    "latency": 4411.43,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.215.15.163:5060",
+    "latency": 2358.54,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.169.188.34:8080",
+    "latency": 12732.68,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.211.194.78:1080",
+    "latency": 2295.46,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.250.159.65:801",
+    "latency": 2333.65,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.104.23.154:3128",
+    "latency": 2320.3,
+    "type": "https"
+  },
+  {
+    "proxy": "https://191.97.13.28:9090",
+    "latency": 8209.58,
+    "type": "https"
+  },
+  {
+    "proxy": "https://154.59.56.172:999",
+    "latency": 3961.24,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.89.159.212:137",
+    "latency": 2128.08,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.209.96.245:3129",
+    "latency": 2311.46,
+    "type": "https"
+  },
+  {
+    "proxy": "https://101.96.96.241:8080",
+    "latency": 4889.78,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.148.4.166:13",
+    "latency": 2402.41,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.92.143.92:9098",
+    "latency": 4482.68,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.121.182.88:8443",
+    "latency": 2385.78,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.210.17.35:8081",
+    "latency": 2281.3,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.116.210.163:8888",
+    "latency": 2357.37,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.216.48.124:8080",
+    "latency": 6762.59,
+    "type": "https"
+  },
+  {
+    "proxy": "https://114.215.127.92:9100",
+    "latency": 2311.98,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.172.120.102:8097",
+    "latency": 14476.58,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.238.60.156:8123",
+    "latency": 2282.77,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.237.107.41:3128",
+    "latency": 2338.87,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.97.141.116:8085",
+    "latency": 14627.6,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.221.139.222:8889",
+    "latency": 2208.53,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.212.165.164:9080",
+    "latency": 2372.87,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.165.41.114:3128",
+    "latency": 876.47,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.214.208:9098",
+    "latency": 2343.26,
+    "type": "https"
+  },
+  {
+    "proxy": "https://12.50.107.221:80",
+    "latency": 261.01,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.90.149.238:8443",
+    "latency": 2127.39,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.124.137.68:8080",
+    "latency": 11233.47,
+    "type": "https"
+  },
+  {
+    "proxy": "https://31.202.84.127:38777",
+    "latency": 2006.67,
+    "type": "https"
+  },
+  {
+    "proxy": "https://18.231.214.206:9999",
+    "latency": 383.68,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.91.120.190:9098",
+    "latency": 2437.95,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.116.181.146:9098",
+    "latency": 4408.48,
+    "type": "https"
+  },
+  {
+    "proxy": "https://185.235.16.12:80",
+    "latency": 783.15,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.217.216.94:8080",
+    "latency": 9829.25,
+    "type": "https"
+  },
+  {
+    "proxy": "https://3.21.156.147:24105",
+    "latency": 2935.72,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.105.122.72:9080",
+    "latency": 2307.85,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.119.20.8:1111",
+    "latency": 4259.35,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.211.195.173:3128",
+    "latency": 2293.85,
+    "type": "https"
+  },
+  {
+    "proxy": "https://198.199.86.11:8080",
+    "latency": 166.96,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.238.60.156:3128",
+    "latency": 2282.2,
+    "type": "https"
+  },
+  {
+    "proxy": "https://108.131.152.118:43",
+    "latency": 409.74,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.220.204.92:81",
+    "latency": 2296.16,
+    "type": "https"
+  },
+  {
+    "proxy": "https://40.192.70.191:35113",
+    "latency": 419.54,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.238.134.126:808",
+    "latency": 4211.58,
+    "type": "https"
+  },
+  {
+    "proxy": "https://165.101.43.181:8080",
+    "latency": 8632.05,
+    "type": "https"
+  },
+  {
+    "proxy": "https://18.231.214.206:8097",
+    "latency": 388.04,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.108.159.113:9080",
+    "latency": 2359.93,
+    "type": "https"
+  },
+  {
+    "proxy": "https://131.221.42.1:4040",
+    "latency": 10211.13,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.76.144.139:59394",
+    "latency": 2283.3,
+    "type": "https"
+  },
+  {
+    "proxy": "https://102.214.104.58:8080",
+    "latency": 15334.18,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.116.210.163:3128",
+    "latency": 2368.13,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.220.205.172:45",
+    "latency": 2252.14,
+    "type": "https"
+  },
+  {
+    "proxy": "https://38.58.126.25:8080",
+    "latency": 3795.95,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.208.149:9999",
+    "latency": 2340.85,
+    "type": "https"
+  },
+  {
+    "proxy": "https://62.234.206.73:3128",
+    "latency": 12203.75,
     "type": "https"
   },
   {
     "proxy": "https://139.224.207.73:1337",
-    "latency": 2494.96,
+    "latency": 2389.73,
     "type": "https"
   },
   {
-    "proxy": "https://47.92.219.102:3128",
-    "latency": 2524.45,
+    "proxy": "https://47.237.107.41:8080",
+    "latency": 2323.68,
     "type": "https"
   },
   {
-    "proxy": "https://47.120.0.231:8081",
-    "latency": 2510.98,
+    "proxy": "https://169.255.77.150:9999",
+    "latency": 5374.9,
     "type": "https"
   },
   {
-    "proxy": "https://8.213.222.247:10000",
-    "latency": 2507.78,
+    "proxy": "https://161.49.84.3:8081",
+    "latency": 8534.16,
     "type": "https"
   },
   {
-    "proxy": "https://101.132.249.207:3128",
-    "latency": 2473.83,
+    "proxy": "https://8.220.204.92:9091",
+    "latency": 2255.82,
     "type": "https"
   },
   {
-    "proxy": "https://47.237.113.119:9999",
-    "latency": 2449.15,
+    "proxy": "https://8.130.90.177:8081",
+    "latency": 2315.17,
     "type": "https"
   },
   {
-    "proxy": "https://47.116.126.57:3128",
-    "latency": 2489.19,
+    "proxy": "https://79.98.32.94:8080",
+    "latency": 4755.99,
     "type": "https"
   },
   {
-    "proxy": "https://39.102.208.149:8080",
-    "latency": 2510.58,
+    "proxy": "https://8.213.197.208:312",
+    "latency": 5052.06,
     "type": "https"
   },
   {
-    "proxy": "https://181.225.32.10:999",
-    "latency": 5247.92,
+    "proxy": "https://121.101.131.234:8090",
+    "latency": 6284.69,
     "type": "https"
   },
   {
-    "proxy": "https://8.148.23.165:80",
-    "latency": 2507.73,
+    "proxy": "https://210.79.141.157:8080",
+    "latency": 3117.82,
     "type": "https"
   },
   {
-    "proxy": "https://47.237.92.86:8118",
-    "latency": 2447.3,
+    "proxy": "https://8.221.139.222:8085",
+    "latency": 4109.17,
     "type": "https"
   },
   {
-    "proxy": "https://47.92.143.92:9080",
-    "latency": 2522.96,
+    "proxy": "https://138.2.64.185:8118",
+    "latency": 1773.97,
     "type": "https"
   },
   {
-    "proxy": "https://149.129.226.9:100",
-    "latency": 2472.91,
+    "proxy": "https://120.26.52.35:8090",
+    "latency": 2367.94,
     "type": "https"
   },
   {
-    "proxy": "https://47.74.46.81:98",
-    "latency": 2327.06,
+    "proxy": "https://34.229.190.39:4091",
+    "latency": 128.71,
     "type": "https"
   },
   {
-    "proxy": "https://47.238.130.212:8008",
-    "latency": 2397.76,
+    "proxy": "https://38.9.213.86:999",
+    "latency": 6774.87,
     "type": "https"
   },
   {
-    "proxy": "https://190.12.150.244:999",
-    "latency": 3307.76,
+    "proxy": "https://177.234.217.42:999",
+    "latency": 5245.68,
     "type": "https"
   },
   {
-    "proxy": "https://47.109.110.100:8033",
-    "latency": 2541.36,
+    "proxy": "https://8.212.165.164:8080",
+    "latency": 2318.08,
     "type": "https"
   },
   {
-    "proxy": "https://47.238.60.156:81",
-    "latency": 2398.06,
+    "proxy": "https://8.137.38.48:3128",
+    "latency": 4424.08,
     "type": "https"
   },
   {
-    "proxy": "https://8.220.205.172:9098",
-    "latency": 2370.29,
+    "proxy": "https://103.204.211.103:443",
+    "latency": 7676.39,
     "type": "https"
   },
   {
-    "proxy": "https://201.7.31.170:8080",
-    "latency": 6338.57,
+    "proxy": "https://8.211.195.139:1080",
+    "latency": 2284.96,
     "type": "https"
   },
   {
-    "proxy": "https://39.102.208.236:1111",
-    "latency": 2524.25,
+    "proxy": "https://47.89.159.212:9098",
+    "latency": 2128.13,
     "type": "https"
   },
   {
-    "proxy": "https://139.196.175.68:8888",
-    "latency": 4511.66,
+    "proxy": "https://139.224.186.221:80",
+    "latency": 2402.28,
     "type": "https"
   },
   {
-    "proxy": "https://149.129.255.179:3128",
-    "latency": 2474.26,
+    "proxy": "https://8.221.139.222:443",
+    "latency": 2204.28,
     "type": "https"
   },
   {
     "proxy": "https://52.56.143.248:3128",
-    "latency": 2492.72,
+    "latency": 698.21,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.104.198.111:8888",
+    "latency": 3004.46,
+    "type": "https"
+  },
+  {
+    "proxy": "https://43.245.93.193:53805",
+    "latency": 17881.92,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.238.134.126:100",
+    "latency": 3922.22,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.122.64.74:8080",
+    "latency": 1630.28,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.213.134.213:8081",
+    "latency": 4281.07,
+    "type": "https"
+  },
+  {
+    "proxy": "https://163.61.112.243:8080",
+    "latency": 12219.43,
+    "type": "https"
+  },
+  {
+    "proxy": "https://34.96.238.40:8080",
+    "latency": 671.01,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.220.205.172:8090",
+    "latency": 2244.55,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.92.219.102:1080",
+    "latency": 2313.27,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.213.128.6:5000",
+    "latency": 2262.71,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.209.96.245:100",
+    "latency": 2303.52,
+    "type": "https"
+  },
+  {
+    "proxy": "https://38.52.148.18:3125",
+    "latency": 9363.91,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.219.229.53:8008",
+    "latency": 2325.23,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.211.162:9080",
+    "latency": 2304.95,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.209.128:10000",
+    "latency": 2315.25,
+    "type": "https"
+  },
+  {
+    "proxy": "https://139.224.186.221:1337",
+    "latency": 2373.54,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.211.42.167:3333",
+    "latency": 2316.78,
+    "type": "https"
+  },
+  {
+    "proxy": "https://38.58.116.107:8080",
+    "latency": 8226.07,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.145.34.133:1111",
+    "latency": 8372.32,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.116.210.163:5060",
+    "latency": 2362.56,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.213.128.6:8800",
+    "latency": 2258.74,
+    "type": "https"
+  },
+  {
+    "proxy": "https://180.211.93.111:8080",
+    "latency": 7072.44,
+    "type": "https"
+  },
+  {
+    "proxy": "https://18.61.230.250:24185",
+    "latency": 3894.99,
+    "type": "https"
+  },
+  {
+    "proxy": "https://13.239.253.213:69",
+    "latency": 303.11,
+    "type": "https"
+  },
+  {
+    "proxy": "https://78.12.136.220:29615",
+    "latency": 143.06,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.120.0.231:9080",
+    "latency": 2390.48,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.210.176:8008",
+    "latency": 2308.96,
+    "type": "https"
+  },
+  {
+    "proxy": "https://180.191.51.69:8082",
+    "latency": 5666.4,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.212.168.170:8082",
+    "latency": 2320.41,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.130.90.177:8888",
+    "latency": 2323.7,
+    "type": "https"
+  },
+  {
+    "proxy": "https://114.215.127.92:8118",
+    "latency": 2305.97,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.210.222:9098",
+    "latency": 4352.4,
+    "type": "https"
+  },
+  {
+    "proxy": "https://119.93.128.161:8082",
+    "latency": 6865.07,
+    "type": "https"
+  },
+  {
+    "proxy": "https://114.215.127.92:2080",
+    "latency": 2328.47,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.213.50:8081",
+    "latency": 2313.75,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.211.51.115:10",
+    "latency": 10536.46,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.137.62.53:9080",
+    "latency": 4529.65,
+    "type": "https"
+  },
+  {
+    "proxy": "https://198.199.86.11:3128",
+    "latency": 162.83,
+    "type": "https"
+  },
+  {
+    "proxy": "https://202.6.206.78:8082",
+    "latency": 8416.25,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.215.15.163:8118",
+    "latency": 2351.68,
+    "type": "https"
+  },
+  {
+    "proxy": "https://41.218.225.250:3128",
+    "latency": 4822.42,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.137.62.53:8443",
+    "latency": 2341.19,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.211.49.86:80",
+    "latency": 2312.79,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.105.122.72:8081",
+    "latency": 2308.16,
+    "type": "https"
+  },
+  {
+    "proxy": "https://154.73.29.217:8080",
+    "latency": 8445.64,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.188.169.95:8080",
+    "latency": 11853.27,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.172.17.14:8080",
+    "latency": 6598.98,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.212.168.170:4145",
+    "latency": 2379.39,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.237.92.86:50",
+    "latency": 2332.14,
+    "type": "https"
+  },
+  {
+    "proxy": "https://213.135.6.13:8080",
+    "latency": 642.66,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.211.195.139:4145",
+    "latency": 2271.62,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.76.144.139:4002",
+    "latency": 2284.56,
+    "type": "https"
+  },
+  {
+    "proxy": "https://121.43.154.123:9098",
+    "latency": 2369.62,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.211.194.85:808",
+    "latency": 2283.88,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.211.42.167:3128",
+    "latency": 2300.13,
+    "type": "https"
+  },
+  {
+    "proxy": "https://202.152.142.99:8080",
+    "latency": 3628.64,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.214.199:9999",
+    "latency": 2313.82,
+    "type": "https"
+  },
+  {
+    "proxy": "https://1.20.101.31:80",
+    "latency": 5245.59,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.76.201.109:8080",
+    "latency": 3307.58,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.252.11.233:8010",
+    "latency": 4140.01,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.211.64:6379",
+    "latency": 2302.71,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.138.131.110:8080",
+    "latency": 2411.79,
+    "type": "https"
+  },
+  {
+    "proxy": "https://13.209.65.136:38528",
+    "latency": 266.58,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.119.22.92:10000",
+    "latency": 2370.99,
+    "type": "https"
+  },
+  {
+    "proxy": "https://170.84.147.216:8087",
+    "latency": 3154.62,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.90.149.238:80",
+    "latency": 2137.8,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.213.213:3128",
+    "latency": 2316.46,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.238.60.156:80",
+    "latency": 2281.69,
+    "type": "https"
+  },
+  {
+    "proxy": "https://94.73.239.124:55443",
+    "latency": 9897.55,
+    "type": "https"
+  },
+  {
+    "proxy": "https://185.128.240.2:3128",
+    "latency": 7304.01,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.138.131.110:8443",
+    "latency": 2366.22,
+    "type": "https"
+  },
+  {
+    "proxy": "https://20.98.234.24:8080",
+    "latency": 146.58,
+    "type": "https"
+  },
+  {
+    "proxy": "https://157.20.207.174:8080",
+    "latency": 11784.6,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.143.8.126:8089",
+    "latency": 8278.97,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.251.74.38:6379",
+    "latency": 4072.83,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.211.64:8443",
+    "latency": 2299.3,
+    "type": "https"
+  },
+  {
+    "proxy": "https://9.154.240.122:8085",
+    "latency": 9292.06,
+    "type": "https"
+  },
+  {
+    "proxy": "https://217.24.245.58:8079",
+    "latency": 1992.12,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.220.204.215:4002",
+    "latency": 2249.21,
+    "type": "https"
+  },
+  {
+    "proxy": "https://45.188.167.25:999",
+    "latency": 13610.79,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.213.187:20002",
+    "latency": 2308.83,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.251.73.54:1080",
+    "latency": 2050.35,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.237.113.119:9999",
+    "latency": 3522.97,
+    "type": "https"
+  },
+  {
+    "proxy": "https://210.4.73.190:8585",
+    "latency": 5770.27,
+    "type": "https"
+  },
+  {
+    "proxy": "https://152.231.25.54:999",
+    "latency": 10812.46,
+    "type": "https"
+  },
+  {
+    "proxy": "https://140.238.32.108:3128",
+    "latency": 1156.13,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.237.2.245:3128",
+    "latency": 2326.54,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.213.50:34567",
+    "latency": 2309.69,
+    "type": "https"
+  },
+  {
+    "proxy": "https://133.232.90.156:80",
+    "latency": 8825.71,
+    "type": "https"
+  },
+  {
+    "proxy": "https://27.123.222.193:8080",
+    "latency": 10634.67,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.250.159.65:60000",
+    "latency": 2337.53,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.133.26.72:8080",
+    "latency": 2033.79,
+    "type": "https"
+  },
+  {
+    "proxy": "https://35.183.78.223:52688",
+    "latency": 144.48,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.91.120.190:9999",
+    "latency": 2451.93,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.220.204.215:8008",
+    "latency": 2243.97,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.251.73.54:81",
+    "latency": 2050.16,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.212.168.170:1000",
+    "latency": 2367.37,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.251.73.54:8888",
+    "latency": 5245.8,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.237.113.119:4145",
+    "latency": 2325.77,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.215.3.250:8443",
+    "latency": 2350.79,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.213.156.191:194",
+    "latency": 2255.34,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.254.36.213:13",
+    "latency": 4084.83,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.211.42.167:4153",
+    "latency": 2307.33,
+    "type": "https"
+  },
+  {
+    "proxy": "https://203.177.217.222:8082",
+    "latency": 4098.91,
+    "type": "https"
+  },
+  {
+    "proxy": "https://160.25.119.84:3125",
+    "latency": 8725.3,
+    "type": "https"
+  },
+  {
+    "proxy": "https://120.26.104.146:6379",
+    "latency": 2362.65,
+    "type": "https"
+  },
+  {
+    "proxy": "https://27.67.54.178:8080",
+    "latency": 10955.53,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.220.204.215:9200",
+    "latency": 4433.37,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.209.163:80",
+    "latency": 2346.23,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.109.110.100:80",
+    "latency": 2352.47,
+    "type": "https"
+  },
+  {
+    "proxy": "https://15.217.107.97:8118",
+    "latency": 938.49,
+    "type": "https"
+  },
+  {
+    "proxy": "https://177.93.36.153:999",
+    "latency": 4049.05,
+    "type": "https"
+  },
+  {
+    "proxy": "https://160.19.19.9:8080",
+    "latency": 3633.79,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.76.46.131:8080",
+    "latency": 12974.81,
+    "type": "https"
+  },
+  {
+    "proxy": "https://191.36.128.73:8080",
+    "latency": 7036.85,
+    "type": "https"
+  },
+  {
+    "proxy": "https://36.95.245.7:8090",
+    "latency": 5379.63,
+    "type": "https"
+  },
+  {
+    "proxy": "https://85.117.61.74:8080",
+    "latency": 3980.95,
+    "type": "https"
+  },
+  {
+    "proxy": "https://200.10.31.159:999",
+    "latency": 4473.92,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.252.18.37:1081",
+    "latency": 2128.97,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.91.120.190:5060",
+    "latency": 2449.22,
+    "type": "https"
+  },
+  {
+    "proxy": "https://195.226.213.251:8888",
+    "latency": 5716.41,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.250.177.202:111",
+    "latency": 2334.89,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.90.167.27:100",
+    "latency": 2129.38,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.252.18.37:8090",
+    "latency": 2129.43,
+    "type": "https"
+  },
+  {
+    "proxy": "https://182.52.136.41:80",
+    "latency": 15858.98,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.121.183.107:4006",
+    "latency": 2386.25,
+    "type": "https"
+  },
+  {
+    "proxy": "https://108.131.152.118:41820",
+    "latency": 527.25,
+    "type": "https"
+  },
+  {
+    "proxy": "https://163.227.87.123:5050",
+    "latency": 18374.84,
+    "type": "https"
+  },
+  {
+    "proxy": "https://98.94.14.234:26183",
+    "latency": 137.52,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.237.2.245:9050",
+    "latency": 2375.07,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.74.46.81:102",
+    "latency": 4215.26,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.211.194.78:312",
+    "latency": 6560.75,
+    "type": "https"
+  },
+  {
+    "proxy": "https://151.158.133.129:8080",
+    "latency": 17366.14,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.162.16.109:8080",
+    "latency": 9489.72,
+    "type": "https"
+  },
+  {
+    "proxy": "https://110.93.218.62:8080",
+    "latency": 10972.18,
+    "type": "https"
+  },
+  {
+    "proxy": "https://38.19.43.139:999",
+    "latency": 3648.55,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.91.109.17:8081",
+    "latency": 2445.46,
+    "type": "https"
+  },
+  {
+    "proxy": "https://154.73.28.173:8080",
+    "latency": 6613.22,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.250.177.202:80",
+    "latency": 2333.7,
+    "type": "https"
+  },
+  {
+    "proxy": "https://136.228.160.250:8080",
+    "latency": 1468.53,
+    "type": "https"
+  },
+  {
+    "proxy": "https://125.209.110.83:39617",
+    "latency": 4856.36,
+    "type": "https"
+  },
+  {
+    "proxy": "https://210.16.85.42:8080",
+    "latency": 15427.44,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.119.22.156:34567",
+    "latency": 4408.26,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.221.138.111:8192",
+    "latency": 2205.62,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.130.37.235:3129",
+    "latency": 2316.25,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.208.149:8090",
+    "latency": 2298.3,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.251.87.199:8081",
+    "latency": 2049.51,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.104.27.249:8008",
+    "latency": 2294.22,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.251.87.199:3129",
+    "latency": 2062.91,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.130.37.235:8800",
+    "latency": 2697.01,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.212.151.166:3128",
+    "latency": 2360.26,
+    "type": "https"
+  },
+  {
+    "proxy": "https://149.129.226.9:4002",
+    "latency": 2355.86,
+    "type": "https"
+  },
+  {
+    "proxy": "https://15.217.214.40:34380",
+    "latency": 303.74,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.252.18.37:8888",
+    "latency": 2131.42,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.130.71.75:11",
+    "latency": 2309.04,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.237.92.86:10",
+    "latency": 2332.99,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.211.49.86:100",
+    "latency": 2313.98,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.238.130.212:8443",
+    "latency": 2282.72,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.208.23:9098",
+    "latency": 4355.98,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.238.130.212:9080",
+    "latency": 2282.64,
+    "type": "https"
+  },
+  {
+    "proxy": "https://38.199.250.3:999",
+    "latency": 5977.79,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.138.125.130:8443",
+    "latency": 2379.94,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.104.16.201:80",
+    "latency": 2326.94,
+    "type": "https"
+  },
+  {
+    "proxy": "https://113.212.109.194:8080",
+    "latency": 18942.01,
+    "type": "https"
+  },
+  {
+    "proxy": "https://18.217.248.118:19578",
+    "latency": 127.01,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.219.229.53:3129",
+    "latency": 2324.91,
+    "type": "https"
+  },
+  {
+    "proxy": "https://45.167.124.251:999",
+    "latency": 7752.02,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.213.197.208:443",
+    "latency": 2374.95,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.229.14.85:8080",
+    "latency": 8536.78,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.212.151.166:4100",
+    "latency": 2317.5,
+    "type": "https"
+  },
+  {
+    "proxy": "https://149.129.255.179:8091",
+    "latency": 2357.14,
+    "type": "https"
+  },
+  {
+    "proxy": "https://160.19.146.82:2022",
+    "latency": 3723.47,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.251.87.199:45",
+    "latency": 2050.62,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.213.187:41890",
+    "latency": 2319.97,
+    "type": "https"
+  },
+  {
+    "proxy": "https://125.25.167.199:80",
+    "latency": 9699.43,
+    "type": "https"
+  },
+  {
+    "proxy": "http://64.76.33.108:999",
+    "latency": 7111.16,
+    "type": "http"
+  },
+  {
+    "proxy": "https://103.145.34.112:1111",
+    "latency": 6268.88,
+    "type": "https"
+  },
+  {
+    "proxy": "https://13.233.172.115:34889",
+    "latency": 451.06,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.109.110.100:9098",
+    "latency": 2378.63,
+    "type": "https"
+  },
+  {
+    "proxy": "https://167.249.30.17:8080",
+    "latency": 3309.77,
+    "type": "https"
+  },
+  {
+    "proxy": "https://203.174.15.138:8080",
+    "latency": 5251.7,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.100.130.127:8080",
+    "latency": 2361.29,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.210.17.35:9090",
+    "latency": 2282.09,
+    "type": "https"
+  },
+  {
+    "proxy": "https://43.198.94.82:11582",
+    "latency": 936.77,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.209.96.245:7070",
+    "latency": 2301.66,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.104.59.56:8888",
+    "latency": 2321.24,
+    "type": "https"
+  },
+  {
+    "proxy": "https://154.27.192.67:999",
+    "latency": 11099.67,
+    "type": "https"
+  },
+  {
+    "proxy": "https://157.15.64.181:8080",
+    "latency": 3229.07,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.130.36.163:8081",
+    "latency": 4093.69,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.211.49.86:5060",
+    "latency": 2302.37,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.104.198.111:9080",
+    "latency": 2313.1,
+    "type": "https"
+  },
+  {
+    "proxy": "https://110.92.72.204:8081",
+    "latency": 10968.65,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.238.60.156:1080",
+    "latency": 5253.97,
+    "type": "https"
+  },
+  {
+    "proxy": "https://149.129.226.9:82",
+    "latency": 2353.39,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.238.128.246:10002",
+    "latency": 2281.96,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.104.198.111:8008",
+    "latency": 2300.3,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.116.126.57:10000",
+    "latency": 2390.36,
+    "type": "https"
+  },
+  {
+    "proxy": "https://49.151.180.194:8082",
+    "latency": 12013.54,
+    "type": "https"
+  },
+  {
+    "proxy": "https://203.2.151.138:8080",
+    "latency": 12467.28,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.76.91.108:8080",
+    "latency": 3333.34,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.104.27.249:8888",
+    "latency": 2312.63,
+    "type": "https"
+  },
+  {
+    "proxy": "https://202.154.19.63:8090",
+    "latency": 6207.39,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.209.163:8090",
+    "latency": 2311.78,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.138.149.37:8008",
+    "latency": 2411.56,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.214.152:9080",
+    "latency": 2308.41,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.213.215.187:30000",
+    "latency": 2384.39,
+    "type": "https"
+  },
+  {
+    "proxy": "https://106.14.104.220:3333",
+    "latency": 2355.37,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.215.15.163:1081",
+    "latency": 2356.71,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.31.235.253:8080",
+    "latency": 7933.46,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.208.102.1:8080",
+    "latency": 8215.35,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.212.151.166:9080",
+    "latency": 2318.02,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.112.15.44:8080",
+    "latency": 2373.51,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.155.168.98:8299",
+    "latency": 4076.95,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.211.194.85:8443",
+    "latency": 2282.53,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.103.30.64:8080",
+    "latency": 842.4,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.150.218.128:3125",
+    "latency": 13928.66,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.212.165.164:5008",
+    "latency": 2356.03,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.252.11.233:8085",
+    "latency": 2128.19,
+    "type": "https"
+  },
+  {
+    "proxy": "https://82.138.122.43:80",
+    "latency": 5028.68,
+    "type": "https"
+  },
+  {
+    "proxy": "https://3.96.141.200:50520",
+    "latency": 146.27,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.251.74.38:161",
+    "latency": 2050.73,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.145.129.43:8083",
+    "latency": 13309.24,
+    "type": "https"
+  },
+  {
+    "proxy": "https://37.187.109.70:10111",
+    "latency": 12139.26,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.238.134.126:4002",
+    "latency": 2282.61,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.250.51.110:8080",
+    "latency": 5371.95,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.252.11.233:82",
+    "latency": 2141.58,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.148.24.225:30005",
+    "latency": 2406.32,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.138.133.207:10000",
+    "latency": 2388.92,
+    "type": "https"
+  },
+  {
+    "proxy": "https://27.112.66.122:8181",
+    "latency": 8535.74,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.119.20.8:2000",
+    "latency": 2389.73,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.210.222:80",
+    "latency": 2308.16,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.220.204.92:8888",
+    "latency": 2245.88,
+    "type": "https"
+  },
+  {
+    "proxy": "https://44.251.163.66:39624",
+    "latency": 3378.92,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.76.144.139:3129",
+    "latency": 2283.19,
+    "type": "https"
+  },
+  {
+    "proxy": "https://38.210.179.7:999",
+    "latency": 1939.43,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.212.165.164:14",
+    "latency": 5461.39,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.208.149:81",
+    "latency": 2345.6,
+    "type": "https"
+  },
+  {
+    "proxy": "https://124.6.164.229:8085",
+    "latency": 11193.54,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.91.120.190:3128",
+    "latency": 2469.87,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.208.236:8443",
+    "latency": 2307.36,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.90.167.27:5000",
+    "latency": 2126.37,
+    "type": "https"
+  },
+  {
+    "proxy": "https://200.10.30.5:8083",
+    "latency": 5265.21,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.121.182.88:8090",
+    "latency": 2387.68,
+    "type": "https"
+  },
+  {
+    "proxy": "https://18.231.126.121:21",
+    "latency": 353.87,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.251.74.38:1081",
+    "latency": 2050.75,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.213.195.191:8080",
+    "latency": 2378.24,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.209.121:80",
+    "latency": 2304.78,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.89.159.212:8010",
+    "latency": 2127.9,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.215.3.250:9797",
+    "latency": 2347.84,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.213.215.187:8080",
+    "latency": 2379.06,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.213.213:8443",
+    "latency": 2949.33,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.120.70.252:8080",
+    "latency": 12406.34,
+    "type": "https"
+  },
+  {
+    "proxy": "https://45.179.200.89:999",
+    "latency": 11786.87,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.135.189.65:82",
+    "latency": 9999.75,
+    "type": "https"
+  },
+  {
+    "proxy": "https://194.177.207.44:3128",
+    "latency": 12907.8,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.133.25.119:8080",
+    "latency": 3943.59,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.213.156.191:138",
+    "latency": 2255.17,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.104.27.89:9098",
+    "latency": 2323.08,
+    "type": "https"
+  },
+  {
+    "proxy": "https://45.174.248.43:999",
+    "latency": 6803.69,
+    "type": "https"
+  },
+  {
+    "proxy": "https://58.147.186.214:3125",
+    "latency": 10543.02,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.251.73.54:6379",
+    "latency": 2054.27,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.238.60.156:2526",
+    "latency": 2282.27,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.130.54.67:3128",
+    "latency": 2320.85,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.211.194.85:8000",
+    "latency": 2293.37,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.252.11.233:8090",
+    "latency": 2137.9,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.148.22.214:9098",
+    "latency": 2421.41,
+    "type": "https"
+  },
+  {
+    "proxy": "https://45.177.16.133:999",
+    "latency": 4163.2,
+    "type": "https"
+  },
+  {
+    "proxy": "https://13.239.253.213:57252",
+    "latency": 319.07,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.91.110.148:20",
+    "latency": 2453.45,
+    "type": "https"
+  },
+  {
+    "proxy": "https://101.251.204.174:8080",
+    "latency": 1122.5,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.213.222.247:8080",
+    "latency": 2375.9,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.220.136.174:8084",
+    "latency": 2379.18,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.213.156.191:8444",
+    "latency": 2245.14,
+    "type": "https"
+  },
+  {
+    "proxy": "https://24.119.238.146:10000",
+    "latency": 8409.02,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.254.36.213:199",
+    "latency": 2051.63,
+    "type": "https"
+  },
+  {
+    "proxy": "https://160.248.7.177:80",
+    "latency": 3913.16,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.203.234.45:8080",
+    "latency": 13772.82,
+    "type": "https"
+  },
+  {
+    "proxy": "https://74.242.169.16:3128",
+    "latency": 3997.52,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.221.138.111:8443",
+    "latency": 2209.33,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.215.12.103:8181",
+    "latency": 2355.87,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.221.141.88:43",
+    "latency": 2204.89,
+    "type": "https"
+  },
+  {
+    "proxy": "https://186.6.202.112:8080",
+    "latency": 4034.48,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.90.149.238:31281",
+    "latency": 2136.77,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.121.183.107:20000",
+    "latency": 2384.74,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.137.62.53:8008",
+    "latency": 2354.43,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.251.73.54:9992",
+    "latency": 2050.26,
+    "type": "https"
+  },
+  {
+    "proxy": "https://160.20.38.66:3125",
+    "latency": 9410.83,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.220.204.92:4145",
+    "latency": 2247.97,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.244.107.9:8080",
+    "latency": 16551.05,
+    "type": "https"
+  },
+  {
+    "proxy": "https://181.57.131.122:8080",
+    "latency": 9773.65,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.146.200.53:7777",
+    "latency": 2302.24,
+    "type": "https"
+  },
+  {
+    "proxy": "https://13.208.246.143:46020",
+    "latency": 244.8,
+    "type": "https"
+  },
+  {
+    "proxy": "https://149.129.255.179:51",
+    "latency": 2356.91,
+    "type": "https"
+  },
+  {
+    "proxy": "https://65.108.159.129:1080",
+    "latency": 658.35,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.211.195.139:8888",
+    "latency": 2280.86,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.130.37.235:8080",
+    "latency": 2356.67,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.90.167.27:443",
+    "latency": 2136.9,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.138.149.37:1177",
+    "latency": 2383.35,
+    "type": "https"
+  },
+  {
+    "proxy": "https://149.129.255.179:77",
+    "latency": 2528.48,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.220.205.172:80",
+    "latency": 2250.8,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.251.74.38:2000",
+    "latency": 2049.33,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.121.183.107:8081",
+    "latency": 2393.53,
+    "type": "https"
+  },
+  {
+    "proxy": "https://110.34.13.4:8080",
+    "latency": 11185.37,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.106.198.144:8080",
+    "latency": 2378.12,
+    "type": "https"
+  },
+  {
+    "proxy": "https://149.86.132.179:8085",
+    "latency": 5384.83,
+    "type": "https"
+  },
+  {
+    "proxy": "https://178.244.245.162:808",
+    "latency": 437.19,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.138.125.130:9098",
+    "latency": 2383.94,
     "type": "https"
   },
   {
     "proxy": "https://39.102.208.23:8008",
-    "latency": 4559.92,
+    "latency": 2309.84,
     "type": "https"
   },
   {
-    "proxy": "https://121.43.154.123:8008",
-    "latency": 2492.92,
+    "proxy": "https://177.234.217.85:999",
+    "latency": 6193.6,
     "type": "https"
   },
   {
-    "proxy": "https://8.211.42.167:25565",
-    "latency": 3763.02,
+    "proxy": "https://8.211.195.173:1081",
+    "latency": 2282.07,
     "type": "https"
   },
   {
-    "proxy": "https://47.121.129.129:6666",
-    "latency": 2515.06,
+    "proxy": "https://47.238.60.156:8081",
+    "latency": 2282.89,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.91.115.179:4002",
+    "latency": 5631.61,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.92.82.167:9080",
+    "latency": 2316.31,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.104.198.111:10",
+    "latency": 3350.2,
+    "type": "https"
+  },
+  {
+    "proxy": "https://190.110.34.253:999",
+    "latency": 6081.05,
+    "type": "https"
+  },
+  {
+    "proxy": "https://137.66.1.45:80",
+    "latency": 464.88,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.238.128.246:8002",
+    "latency": 2281.61,
+    "type": "https"
+  },
+  {
+    "proxy": "https://200.24.152.222:999",
+    "latency": 3261.34,
+    "type": "https"
+  },
+  {
+    "proxy": "https://39.102.211.162:8888",
+    "latency": 2346.98,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.91.89.3:8099",
+    "latency": 2303.71,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.215.12.103:2012",
+    "latency": 2357.53,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.91.109.17:123",
+    "latency": 2450.44,
+    "type": "https"
+  },
+  {
+    "proxy": "https://45.126.250.34:8080",
+    "latency": 6713.92,
+    "type": "https"
+  },
+  {
+    "proxy": "https://103.156.233.195:3125",
+    "latency": 15492.49,
+    "type": "https"
+  },
+  {
+    "proxy": "https://51.94.221.175:1857",
+    "latency": 336.19,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.91.109.17:9200",
+    "latency": 2433.69,
+    "type": "https"
+  },
+  {
+    "proxy": "https://52.195.147.51:8082",
+    "latency": 209.35,
+    "type": "https"
+  },
+  {
+    "proxy": "https://82.148.13.136:80",
+    "latency": 11008.91,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.138.133.207:3129",
+    "latency": 3431.7,
+    "type": "https"
+  },
+  {
+    "proxy": "https://47.251.87.74:1036",
+    "latency": 3645.07,
+    "type": "https"
+  },
+  {
+    "proxy": "https://8.220.204.215:808",
+    "latency": 2251.44,
     "type": "https"
   }
 ]
